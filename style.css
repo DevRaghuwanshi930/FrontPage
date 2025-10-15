@@ -1,0 +1,44 @@
+@font-face {
+    font-family: f;
+    src: url(./shlop\ rg.otf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+#outer{
+    height: 100%;
+    width: 100%;
+    background-color: blue;
+    background-image: url(https://plus.unsplash.com/premium_photo-1737182592549-0c83f93e2903?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDN8Q0R3dXdYSkFiRXd8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=60&w=1000);
+    background-size: cover;
+    background-position: center;
+    font-family: f;
+    padding-top: 50px;
+    text-align: center;
+}
+
+h1{
+    margin: 20px;
+    font-size: 80px;
+    font-weight: 500;
+}
+
+button{
+    background-color: rgb(158, 10, 10);
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-family: f;
+    font-weight: 400;
+}
+button:hover{
+    background-color: brown;
+    transform: scale(1.05);
+}
